@@ -5,7 +5,7 @@ Register Number: 922525244031
 Department: CSBS
 Year: 1st Year
 📌 About
-This repository is created as part of GitHub workshop submission by Rubavignesh.
+This repository is created as part of GitHub workshop submission by Muthupandi.
 
 📂 Contents
 README.md
